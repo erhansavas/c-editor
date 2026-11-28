@@ -32,12 +32,12 @@ C Editor bu kodu hiç değiştirmeden Mac’te çalıştırır. Kodu yazın ya d
 macOS 13 Ventura ya da daha yenisi yüklü bir Mac gerekir: Apple çipli (M1 ve sonrası) ya da Intel işlemcili.
 2018’den bu yana çıkan bütün Mac’ler ve 2017’nin iMac, MacBook Pro ve MacBook modelleri bunu karşılar.
 
-1. [Sürümler](https://github.com/erhansavas/c-editor/releases) sayfasından `C-Editor-0.6.1.dmg` dosyasını indirin.
+1. [Sürümler](https://github.com/erhansavas/c-editor/releases) sayfasından `C-Editor-0.6.2.dmg` dosyasını indirin.
 2. Açın ve **C Editor**’ü **Applications** klasörüne sürükleyin.
 3. İlk açılışta Mac izin isterse: **Sistem Ayarları › Gizlilik ve Güvenlik › Yine de Aç**.
 4. İlk ⌘R’de Apple’ın derleyicisinin kurulması istenirse **Kur**’a tıklayın; kurulum bitince ⌘R’ye yeniden basın.
 
-İndirdiğiniz dosyayı doğrulamak isterseniz: `shasum -a 256 -c C-Editor-0.6.1.dmg.sha256`
+İndirdiğiniz dosyayı doğrulamak isterseniz: `shasum -a 256 -c C-Editor-0.6.2.dmg.sha256`
 
 ## Okuldan gelen kod
 

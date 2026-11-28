@@ -656,10 +656,12 @@ NSArray<UTType*>* source_types() {
     const bool hint = std::string_view(line.UTF8String).starts_with(cedit::hint_prefix);
     const auto parsed = cedit::parse_diagnostics((hint ? above : line).UTF8String, _path.lastPathComponent.fileSystemRepresentation);
     if (parsed.empty()) return;
+    // Lines deleted since the build may have taken the message's line away: the jump goes to the last line instead.
+    const std::size_t target = std::min(parsed.front().line, _editor->line_count() - 1);
     std::size_t column = parsed.front().column;
     if (_format.encoding == cedit::Encoding::windows1254)  // the log counts the file's one-byte letters, the editor UTF-8 bytes
-        column = cedit::utf8_column(_editor->line(parsed.front().line), column);
-    [_editorView goToLine:parsed.front().line column:column];
+        column = cedit::utf8_column(_editor->line(target), column);
+    [_editorView goToLine:target column:column];
 }
 
 @end

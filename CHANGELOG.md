@@ -1,5 +1,11 @@
 # Değişiklikler
 
+## 0.6.2 — 28 Kasım 2026
+
+- Windows-1254 kaydedilmiş bir dosyada, derlemeden sonra satırlar silinince artık var olmayan bir satırı gösteren
+  derleme mesajına tıklamak uygulamayı çökertebiliyor, kaydedilmemiş değişiklikler kaybolabiliyordu. Artık imleç
+  dosyanın son satırına gider.
+
 ## 0.6.1 — 14 Kasım 2026
 
 - Windows-1254 kaydedilmiş, Türkçe harf içeren bir satırda derleme mesajına ya da altındaki açıklamaya tıklayınca
